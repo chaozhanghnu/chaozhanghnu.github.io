@@ -27,6 +27,7 @@ layout: default
       <li data-target="#myCarousel" data-slide-to="3"></li>
       <li data-target="#myCarousel" data-slide-to="4"></li>
       <li data-target="#myCarousel" data-slide-to="5"></li>
+      <li data-target="#myCarousel" data-slide-to="6"></li>
     </ol>
 
     <!-- 轮播（Carousel）项目 -->
@@ -41,6 +42,14 @@ layout: default
       <div class="item">
         <video class="carousel-video" muted playsinline preload="metadata">
           <source src="{{ '/videos/home-video-1.mp4' | relative_url }}" type="video/mp4">
+          您的浏览器不支持视频播放。
+        </video>
+      </div>
+
+      <!-- 插入在两个已有视频之间的新视频 -->
+      <div class="item">
+        <video class="carousel-video" muted playsinline preload="metadata">
+          <source src="{{ '/videos/home-video-3.mp4' | relative_url }}" type="video/mp4">
           您的浏览器不支持视频播放。
         </video>
       </div>
