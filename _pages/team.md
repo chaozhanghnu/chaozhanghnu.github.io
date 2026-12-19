@@ -157,8 +157,8 @@ permalink: /team/
   {% endif %}
 
   {% if member.number_educ == 2 %}
-  <p> {{ member.education1 }} </p>
-  <p> {{ member.education2 }} </p>
+  <p style="margin-left: calc(28% + 22px); text-wrap: balance;"> {{ member.education1 }} </p>
+  <p style="margin-left: calc(28% + 22px); text-wrap: balance;"> {{ member.education2 }} </p>
   {% endif %}
 
   {% if member.number_educ == 3 %}
