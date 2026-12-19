@@ -4,6 +4,7 @@ title: "Postdoctoral Positions at UNSAT Lab, Hunan University"
 date: 2026-10-21
 author: UNSAT Lab
 category: news
+pinned: true
 excerpt: "UNSAT Lab invites applications for postdoctoral positions in porous media physics, AI for climate-induced geohazards, and AI for tunneling. Apply by 31 December 2026."
 permalink: /news/2026/10/postdoctoral-positions/
 ---

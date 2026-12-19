@@ -9,11 +9,11 @@ permalink: /
 <h4>Research Theme</h4>
 
 <p><font size=4>"UNSAT" stands for the two key aspects of our research endeavor: one for physics and mechanics of UNSATurated porous media; another for UNderground Space Advanced Technologies. </font></p>
-<p><font size=4>This group is directed by Prof. Chao Zhang in the Department of Civil Engineering at Hunan University. We are a part of Center for Underground Space Advanced Technologies directed by Prof. Renpeng Chen. </font></p>
+<p><font size=4>This group is directed by Prof. Chao Zhang in the Department of Civil Engineering at Hunan University. We are part of the Center for Underground Space Advanced Technologies directed by Prof. Renpeng Chen. </font></p>
 
 <font size=4>Our current research at Hunan University encompasses the following interconnected areas:</font>
 <ul>
-    <li><font size=4>Phase Equilibirum and Transition in Porous Media</font></li>
+    <li><font size=4>Phase Equilibrium and Transition in Porous Media</font></li>
     <li><font size=4>AI for Testing and Modelling of Unsaturated Soils</font></li>
     <li><font size=4>Soil - Shield Machine Interaction and Its Intelligent Control</font></li>
     <li><font size=4>Advanced Testing and Resilience for Underground Structures</font></li>
@@ -21,19 +21,21 @@ permalink: /
 
 <hr />
 
-<h4>Recent News</h4>
+<h4 id="recent" style="scroll-margin-top:75px">Recent News</h4>
 
 <!-- 自动读取 _posts 文件夹中 category: news 的新闻，并按日期自动排序 -->
-{% assign recent_news = site.categories.news %}
+{% assign pinned_news = site.categories.news | where: "pinned", true %}
+{% assign other_news = site.categories.news | where_exp: "item", "item.pinned != true" %}
+{% assign recent_news = pinned_news | concat: other_news %}
 {% for post in recent_news %}
 <p>
     <font size=4>
         {% if post.quick_news %}
             {{ post.news_prefix }} "<a href="{{ post.external_url }}">{{ post.title }}</a>" by {{ post.journal }}. -{{ post.date | date: "%m/%Y" }}
         {% else %}
-            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            <a href="{{ post.url | relative_url }}">{{ post.display_title | default: post.title }}</a>
             <br>
-            {{ post.excerpt | strip_html }} -{{ post.date | date: "%m/%Y" }}
+            {% if post.display_title %}{{ post.excerpt }}{% else %}{{ post.excerpt | strip_html }}{% endif %} -{{ post.date | date: "%m/%Y" }}
         {% endif %}
     </font>
 </p>
