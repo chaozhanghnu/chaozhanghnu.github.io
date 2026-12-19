@@ -181,6 +181,14 @@ After uploading it to images/publication-covers/PRF.jpg, remove these comment ma
 
 8. <u>Jiaxing Zhou</u>, Zihan Yang, **Chao Zhang**, <u>Zhixiong Lang</u>, Peng Deng, Ze Chen, Shiling Pei, and Renpeng Chen. ["Seismic Fragility of Segmental Tunnels with Optimal Pairs of Intensity Measure and Engineering Demand Parameter."](https://doi.org/10.1016/j.soildyn.2025.109981) Soil Dynamics and Earthquake Engineering 202 (2026): 109981.
 
+9. <u>Yangkai Gong</u>, **Chao Zhang**, <u>Ziheng Geng</u>, Xuan Zhang, and Renpeng Chen. ["Shield-Ground Interaction during Earth Pressure Balance Shield Tunneling: Insights from Field Strain Monitoring."](https://doi.org/10.1016/j.ymssp.2026.114881) Mechanical Systems and Signal Processing 259 (2026): 114881.
+
+10. <u>Yuhan Yang</u>, <u>Zhenhai Liu</u>, **Chao Zhang**, Qihang Huang, Wenqi Ding, and Renpeng Chen. ["Stress and Stiffness Anisotropies of Sands during High-Stress Oedometer Test."](https://doi.org/10.1016/j.trgeo.2026.102417) Transportation Geotechnics 66 (2026): 102417.
+
+11. <u>Ziheng Geng</u>, Zihan Yang, <u>Yi Dai</u>, <u>Du Han</u>, Zhixiong Zheng, and **Chao Zhang**. ["A Transferable Random Forest Algorithm for Tunneling-Induced Maximum Ground Settlement Prediction across Projects."](https://doi.org/10.1016/j.engappai.2026.116302) Engineering Applications of Artificial Intelligence 185 (2026): 116302.
+
+12. Yi Dong, Lin Lv, Pengzhi Pan, Liang Guo, **Chao Zhang**, and Hejuan Liu. ["Thermal Conductivity of Lunar Simulant with Varying Water-Ice Saturation and Morphology."](https://doi.org/10.1029/2026JE009900) Journal of Geophysical Research: Planets 131, no. 9 (2026): e2026JE009900.
+
 *****
 
 <font size=5> 2025 </font>
