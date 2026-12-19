@@ -1,11 +1,3 @@
-- name: <a href="https://gitlwnc.github.io/"> Yuhan Yang </a>
-  photo: YYH.jpg
-  info1: Research topic - Desiccation cracking of granular materials
-  info2: WeChat - yyh_ce
-  email: Email - yhyang@hnu.edu.cn
-  number_educ: 1
-  education1: B.S. Hunan University
-
 - name: Jihao Yuan
   photo: YJH.jpg
   info1: Research topic - Rainfall-induced slope instability in cracked soils
@@ -30,10 +22,10 @@
   number_educ: 1
   education1: B.S. Henan University
 
-- name: Boyang Ji
-  photo: JBY.jpg
-  info1: Research topic - AI for unsaturated soils
-  info2: WeChat - byjioo
-  email: Email - jiboyang@hnu.edu.cn
+- name: Yimu Luan
+  photo: LYM.jpg
+  info1: Research topic - Cryosuction in porous media
+  info2: WeChat - Yi_mu_luan
+  email: Email - Yimuluan@hnu.edu.cn
   number_educ: 1
   education1: B.S. Hunan University

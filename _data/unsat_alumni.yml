@@ -32,6 +32,31 @@
       number_educ: 1
       education1: B.S. Xi 'an University of Technology
 
+    - name: <a href="https://gitlwnc.github.io/"> Yuhan Yang </a>
+      photo: YYH.jpg
+      info1: Research topic - Desiccation cracking of granular materials
+      info2: WeChat - yyh_ce
+      email: Email - yhyang@hnu.edu.cn
+      number_educ: 1
+      education1: B.S. Hunan University
+
+    - name: Yangkai Gong
+      photo: GYK.jpeg
+      info1: Research topic - AI for shield tunneling
+      info2: WeChat - gongyk_
+      email: Email - gongyk@hnu.edu.cn
+      number_educ: 1
+      education1: B.S. Guangxi University
+
+    - name: Zhengan Liu
+      photo: LZA.jpeg
+      info1: Research topic - Underground structural testing techniques
+      info2: WeChat - l819139426
+      email: Email - zaliu@hnu.edu.cn
+      number_educ: 2
+      education1: B.S. Central South University
+      education2: M.S. Central South University
+
 - year: 2025
   members:
     - name: Ningning Zhao
